@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="goldLogo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3d27a"/>
+      <stop offset="0.5" stop-color="#c9992f"/>
+      <stop offset="1" stop-color="#8a651c"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#goldLogo)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- stem -->
+    <path d="M100 60 L100 118"/>
+    <!-- leaves -->
+    <path d="M100 62 C 78 58, 62 70, 58 92 C 82 92, 98 80, 100 62 Z" fill="url(#goldLogo)" stroke="none"/>
+    <path d="M100 62 C 122 58, 138 70, 142 92 C 118 92, 102 80, 100 62 Z" fill="url(#goldLogo)" stroke="none"/>
+    <path d="M100 80 C 84 78, 72 88, 69 104 C 88 104, 99 94, 100 80 Z" fill="url(#goldLogo)" stroke="none"/>
+    <path d="M100 80 C 116 78, 128 88, 131 104 C 112 104, 101 94, 100 80 Z" fill="url(#goldLogo)" stroke="none"/>
+    <path d="M100 98 C 90 97, 82 104, 80 115 C 93 115, 100 108, 100 98 Z" fill="url(#goldLogo)" stroke="none"/>
+    <path d="M100 98 C 110 97, 118 104, 120 115 C 107 115, 100 108, 100 98 Z" fill="url(#goldLogo)" stroke="none"/>
+    <!-- roots -->
+    <path d="M100 118 C 90 128, 84 138, 84 150"/>
+    <path d="M100 118 C 110 128, 116 138, 116 150"/>
+    <path d="M100 118 C 100 132, 100 142, 100 155"/>
+    <path d="M100 122 C 78 130, 66 138, 60 148"/>
+    <path d="M100 122 C 122 130, 134 138, 140 148"/>
+    <path d="M84 150 C 78 154, 74 158, 70 163"/>
+    <path d="M116 150 C 122 154, 126 158, 130 163"/>
+  </g>
+</svg>

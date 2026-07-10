@@ -1,0 +1,34 @@
+[
+  {
+    "id": "savia-limpieza",
+    "product_name": "Savia de Limpieza",
+    "subtitle": "Limpiador Facial Syndet | Purificación Botánica Equilibrada",
+    "category_line": "Para Todo Tipo de Piel — Equilibrio",
+    "storage_note": "Conservar en lugar fresco y seco, alejado de la luz solar directa.",
+    "size": "100 ml",
+    "modo_uso": "Agitar antes de usar. Aplicar una pequeña cantidad sobre el rostro húmedo. Masajear suavemente evitando el contacto con los ojos. Aclarar con abundante agua.",
+    "ingredientes": "Laurus Nobilis Leaf Water (Hidrolato de Laurel), Cedrus Atlantica Bark Oil, Cymbopogon Nardus Oil, Disodium Cocoyl Glutamate, Coco-Glucoside, Sodium Cocoyl Isethionate, Xanthan Gum, Dehydroacetic Acid, Polysorbate 80, Benzyl Alcohol, Potassium Sorbate.",
+    "advertencias": "Solo uso externo. No ingerir. Evitar contacto directo con ojos; si ocurre, aclarar con agua. Mantener fuera del alcance de niños y mascotas. Descontinuar uso si aparece irritación.",
+    "fabricante": "Fabricante: El Floema · La Unión, Región de Los Ríos, Chile.",
+    "social": "@elfloema",
+    "lote": "L010-2027",
+    "vencimiento": "06.28",
+    "width_mm": 150
+  },
+  {
+    "id": "crema-antiage",
+    "product_name": "Crema Anti‑Age Regeneradora",
+    "subtitle": "Nutrición Botánica Intensiva",
+    "category_line": "",
+    "storage_note": "",
+    "size": "50 g",
+    "modo_uso": "Aplicar una pequeña cantidad sobre el rostro y cuello limpios. Masajear suavemente con movimientos circulares ascendentes hasta su total absorción. Ideal para uso diario, preferiblemente nocturno.",
+    "ingredientes": "Aqua (Hidrolato de Laurel), Prunus Amygdalus Dulcis Oil, Butyrospermum Parkii Butter, Behentrimonium Methosulfate, Cetyl Alcohol, Urea, Inulin, Xylitol, Panthenol, Tocopherol, Benzyl Alcohol, Dehydroacetic Acid.",
+    "advertencias": "Solo uso externo. Evitar contacto con ojos. Mantener en lugar fresco y seco. Descontinuar si aparece irritación.",
+    "fabricante": "Fabricado en La Unión, Chile.",
+    "social": "@elfloema",
+    "lote": "L020-2027",
+    "vencimiento": "",
+    "width_mm": 105
+  }
+]
